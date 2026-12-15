@@ -40,3 +40,4 @@ c: 2
 
 d: 9
 ## Result
+Thus, the Python program to evaluate boolean and arithmetic expressions using True and False was executed successfully.
