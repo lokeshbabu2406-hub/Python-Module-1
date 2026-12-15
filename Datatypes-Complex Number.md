@@ -34,3 +34,4 @@ Complex number: (5+3j)
 Real part: 5.0
 Imaginary part: 3.0 
 ## Result
+The program successfully creates a complex number using user inputs and displays its real and imaginary parts using .real and .imag attributes.
