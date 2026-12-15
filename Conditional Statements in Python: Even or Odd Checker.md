@@ -22,7 +22,7 @@ else:
 
     print("ODD")
 ## Output
-12
+Enter a number: 12
 
 EVEN
 ## Result
