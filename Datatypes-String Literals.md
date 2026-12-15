@@ -17,3 +17,4 @@ Enter a string: Neil Armstrong
 
 Neil Armstrong
 ## Result
+The program successfully reads a string input from the user and prints it using a variable.
